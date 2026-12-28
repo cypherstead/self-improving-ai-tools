@@ -4,8 +4,6 @@
 
 <p align="center">AI tools that learn from your corrections, with proof of the work you accept.</p>
 
-<p align="center"><a href="https://grovely.xyz">Website</a> · <a href="https://grovely.xyz/app">Open Studio</a> · <a href="https://x.com/grovelyai">X</a></p>
-
 <p align="center"><b>$GROVE</b> on Robinhood Chain (chain ID 4663)<br><code>0xf338Dc2f2A71A48849BA5EE1e24F22f760Bc0232</code></p>
 
 Grove is an open source workspace for everyday AI jobs: checking a message for scams, explaining a letter, writing a reply, asking your own documents. When an answer misses, you correct it once. Grove turns the correction into a lesson, rewrites the tool's instructions, and keeps the new version only if it beats the old one on lessons it has not seen. Accepted answers get a receipt that can be sealed on Robinhood Chain and checked by anyone.
@@ -36,7 +34,7 @@ Next.js exports static files to `dist/`, and the engine serves them next to its 
 You need Node.js 22 or newer. On Windows, double-click `Grove.cmd`. Or:
 
 ```sh
-git clone https://github.com/charles-grove/grove && cd grove
+git clone https://github.com/david-pigent/self-improving-ai-tools && cd self-improving-ai-tools
 npm install
 npm start        # builds, then opens on http://localhost:8787/app
 ```
